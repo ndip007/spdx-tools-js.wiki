@@ -141,3 +141,6 @@ Add full support for complex license expressions
 
 `LicenseID: undefined `
 `ExtractedText: <text>undefined</text>`
+
+Current work:
+* I am now testing the validation of the spdx document created.
