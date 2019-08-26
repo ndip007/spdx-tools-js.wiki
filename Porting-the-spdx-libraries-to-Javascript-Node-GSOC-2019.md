@@ -142,5 +142,26 @@ Add full support for complex license expressions
 `LicenseID: undefined `
 `ExtractedText: <text>undefined</text>`
 
-Current work:
+# How to use:
+
+* Create a virtualenv for the project
+* Activate the virtualenv
+* Clone the project in the virtualenv
+* Install node modules:
+`npm install`
+* Build the project:
+`npm run build`
+* Use
+The project is now fit for use in any of your javascript apps.
+For now, I left the command `npm run start` to create an spdx tv document
+
+# Current work:
 * I am now testing the validation of the spdx document created.
+
+# Future work:
+* RDF document tests and corrections
+* SPDX document writing tests and corrections
+* SPDX viewer tests and corrections
+
+
+
